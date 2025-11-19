@@ -1,0 +1,10 @@
+#foto {
+    width: 500px;
+    height: 300px;
+}
+
+.chica {
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+}
